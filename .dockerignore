@@ -1,0 +1,10 @@
+**/node_modules
+**/.git
+**/.angular
+**/dist
+**/coverage
+canal11-frontend/.angular
+canal11-frontend/node_modules
+canal11-backend/node_modules
+**/*.log
+**/.env
